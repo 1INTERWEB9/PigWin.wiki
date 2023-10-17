@@ -1,5 +1,4 @@
-# Back-end
-In this section, you find the explanation about all PigWin's back-end code.
+In this section, you find the explanation about all PigWin's back-end structure.
 
 ##  File's structure
 
