@@ -2,7 +2,7 @@ In this section, you find the explanation about all PigWin's back-end structure.
 
 ##  File's structure
 
-![Server structure](https://media.discordapp.net/attachments/667043509387264004/1163921686626832404/Diagrama_en_blanco.png?ex=6541558a&is=652ee08a&hm=8b8ebb85147c5f88f908c98d4f8920b4b333f15cb0baeb8895f34a729241eaea&=&width=243&height=442)
+![Server structure](https://media.discordapp.net/attachments/667043509387264004/1163921686626832404/Diagrama_en_blanco.png?ex=6541558a&is=652ee08a&hm=8b8ebb85147c5f88f908c98d4f8920b4b333f15cb0baeb8895f34a729241eaea&=&width=1080&height=1920)
 
 ## General config's file
 
